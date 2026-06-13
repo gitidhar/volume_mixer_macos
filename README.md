@@ -1,0 +1,1 @@
+This is an implementation of a volume mixer for MacOS, commonly found on Windows operating systems
